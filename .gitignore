@@ -1,0 +1,21 @@
+# Build outputs
+*.hex
+*.cof
+*.elf
+*.map
+*.o
+*.obj
+*.lst
+*.d
+*.p1
+
+# MPLAB / NetBeans project files
+nbproject/private/
+dist/
+build/
+debug/
+.production/
+
+# OS files
+.DS_Store
+Thumbs.db
